@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login form</title>
+<style>
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ body {
+  height: 100vh;
+  background: url(moviz.jpg) no-repeat center center/cover;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background-color: rgb(78, 7, 7);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 300px;
+  text-align: center;
+
+}
+
+
+
+
+.login-card h2 {
+  margin-bottom: 25px;
+  color: black;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px 10px;
+  margin: 10px 0;
+  border: 1px solid black;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: black;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.login-card button:hover {
+  background-color: maroon;
+  transform: scale(1.03);
+  
+}
+
+</style>
+  
+</head>
+<body>
+  <div class="login-card">
+    <h2>LOGIN</h2>
+    <form>
+      <input type="username" placeholder="username" required>
+      <input type="password" placeholder=type="Password" required>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</body>
+</html>
+
+
+<!--1. Basic Page Setup
+
+The code starts with <!DOCTYPE html> and <html> tags to define an HTML5 document.
+The <meta> tags ensure proper character encoding and make the page responsive on all screens.
+The <title> tag sets the title of the webpage shown on the browser tab-->
+
+
+<!--2. Body Styling & Background
+
+The body is styled to take full screen height using height: 100vh.
+A background image (moviz.jpg) is applied with full cover and center alignment.
+Flexbox is used (display: flex; justify-content: center; align-items: center;) to perfectly center the login box on the page.-->
+
+
+<!--3. Login form Design
+
+.login-form creates the main login container with padding, dark background color, rounded corners, and shadow.
+It sets a fixed width and centers all text inside.
+This box holds the form elements including heading, inputs, and button.-->
+
+
+<!--4. Input Field Styling
+
+The input fields are styled to have full width, padding, margin, and a small black border.
+Rounded corners (border-radius: 8px) and a readable font size make them look cleaner.
+Each input is spaced vertically using margin: 10px 0.-->
+
+
+<!--5. Button Styling & Hover Animation
+
+The login button is designed with a black background, white text, and smooth rounded corners.
+Hover effects change the button color to maroon and apply a slight zoom (transform: scale(1.03)).
+This gives an interactive feel when the user moves the mouse over the button.-->
